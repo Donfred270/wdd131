@@ -1,0 +1,187 @@
+:root {
+  --espresso: #302018;
+  --cream: #faf3e8;
+  --copper: #8c3e1f;
+  --dark-roast: #352e29;
+  --paper: #fffaf3;
+  --border: #d8c7b6;
+  --heading-font: "Playfair Display", Georgia, serif;
+  --body-font: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--dark-roast);
+  font-family: var(--body-font);
+  line-height: 1.6;
+}
+
+.page-width {
+  width: min(100% - 2.5rem, 60rem);
+  margin-inline: auto;
+}
+
+.masthead {
+  padding-block: 1.25rem;
+  background: var(--espresso);
+  color: var(--cream);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-mark {
+  position: relative;
+  display: grid;
+  flex: 0 0 3.25rem;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--cream);
+}
+
+.brand-mark::before {
+  content: "";
+  width: 1.1rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--copper);
+  transform: rotate(34deg);
+}
+
+.brand-mark::after {
+  position: absolute;
+  content: "";
+  width: .45rem;
+  height: 1.35rem;
+  border-right: 2px solid var(--cream);
+  border-radius: 50%;
+  transform: translateX(-.2rem) rotate(34deg);
+}
+
+.document-label {
+  margin: 0 0 .2rem;
+  font-size: .8rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+h1, h2, .heading-sample {
+  font-family: var(--heading-font);
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 5vw, 3rem);
+}
+
+main { padding-block: 1.5rem 3rem; }
+section + section { margin-top: 1.85rem; }
+
+h2 {
+  width: fit-content;
+  margin: 0 0 .65rem;
+  padding-bottom: .25rem;
+  border-bottom: 3px solid var(--copper);
+  color: var(--espresso);
+  font-size: 1.45rem;
+}
+
+p { margin: 0; }
+ul { margin: .45rem 0 0; padding-inline-start: 1.3rem; }
+li + li { margin-top: .25rem; }
+
+.palette, .type-samples {
+  display: grid;
+  gap: .75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.palette { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+
+.palette li, .type-samples li {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--paper);
+}
+
+.palette li div, .type-samples li { padding: .6rem .75rem; }
+.palette strong span { display: block; font-size: .85rem; }
+.palette p { font-size: .9rem; }
+.swatch { display: block; height: 2.75rem; border-bottom: 1px solid var(--border); }
+.espresso .swatch { background: var(--espresso); }
+.cream .swatch { background: var(--cream); }
+.copper .swatch { background: var(--copper); }
+.roast .swatch { background: var(--dark-roast); }
+.heading-sample { font-size: 1.15rem; }
+
+.wireframes {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+figure { margin: 0; min-width: 0; }
+figcaption { margin-bottom: .4rem; font-weight: 700; }
+
+.wireframe {
+  padding: .55rem;
+  border: 1px solid var(--dark-roast);
+  border-radius: .45rem;
+  background: var(--paper);
+  font-size: .78rem;
+  line-height: 1.3;
+}
+
+.wireframe.mobile { max-width: 16rem; }
+.wireframe [aria-hidden] { display: grid; gap: .35rem; }
+.wire-row, .wire-columns { display: flex; gap: .35rem; }
+.wire-row { justify-content: space-between; align-items: center; }
+.wire-columns > * { flex: 1 1 0; min-width: 0; }
+
+.wire-row, .wire-block {
+  padding: .45rem;
+  border: 1px solid var(--border);
+}
+
+.wire-block { display: grid; place-content: center; text-align: center; }
+
+.wire-image {
+  min-height: 3.45rem;
+  background: var(--cream);
+  border-style: dashed;
+}
+
+.wire-button {
+  display: block;
+  width: fit-content;
+  margin: .3rem auto 0;
+  padding: .18rem .35rem;
+  border: 1px solid var(--copper);
+  color: var(--copper);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (min-width: 42rem) {
+  .type-samples { grid-template-columns: repeat(2, 1fr); }
+  .wireframes { grid-template-columns: 1fr 2fr; }
+}

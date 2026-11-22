@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Website plan for Origem Coffee, a specialty coffee project featuring Brazilian beans, a filterable menu, and a contact form.">
+  <meta name="author" content="Donfred Vallon">
+  <title>Origem Coffee | Website Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="page-width brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <p class="document-label">Website Planning Document</p>
+        <h1>Origem Coffee</h1>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-width">
+    <section>
+      <h2>Site Name</h2>
+      <p><strong>Origem Coffee</strong> takes its name from the Portuguese word for “origin,” reflecting the café’s focus on where its Brazilian coffee beans are grown. The coffee bean mark in this document will also appear in the website header.</p>
+    </section>
+
+    <section>
+      <h2>Site Purpose</h2>
+      <p>The website will help coffee drinkers discover a specialty café and choose a drink or beans based on their taste. It will have three pages with shared navigation.</p>
+      <ul>
+        <li><strong>Home</strong> introduces the café, highlights featured drinks, and explains where the beans come from.</li>
+        <li><strong>Menu</strong> lists drinks and beans with prices and tasting notes. Visitors can filter by category and save a favorite on their device.</li>
+        <li><strong>Visit &amp; Contact</strong> lists the café’s location and hours and provides a form for questions about drinks, beans, and visits.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Scenarios</h2>
+      <ul>
+        <li>What can I order if I like a smooth coffee with chocolate notes?</li>
+        <li>Which Brazilian beans can I buy to brew at home, and how much do they cost?</li>
+        <li>When is the café open, and how can I ask about milk alternatives?</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Color Schema</h2>
+      <ul class="palette">
+        <li class="espresso"><span class="swatch" aria-hidden="true"></span><div><strong>Espresso <span>#302018</span></strong><p>Header and footer backgrounds, headings</p></div></li>
+        <li class="cream"><span class="swatch" aria-hidden="true"></span><div><strong>Cream <span>#FAF3E8</span></strong><p>Page background and text on dark surfaces</p></div></li>
+        <li class="copper"><span class="swatch" aria-hidden="true"></span><div><strong>Copper <span>#8C3E1F</span></strong><p>Links, buttons, and section rules</p></div></li>
+        <li class="roast"><span class="swatch" aria-hidden="true"></span><div><strong>Dark Roast <span>#352E29</span></strong><p>Paragraph and list text</p></div></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Typography</h2>
+      <ul class="type-samples">
+        <li><strong class="heading-sample">Playfair Display</strong><p>Used for the site title and section headings.</p></li>
+        <li><strong>DM Sans</strong><p>Used for body text, navigation, buttons, and form labels.</p></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Wireframes</h2>
+      <p>The home page stacks its sections on mobile. On desktop, the hero and origin sections pair text with images, and featured drinks appear in three columns.</p>
+      <div class="wireframes">
+        <figure>
+          <figcaption id="mobile-caption">Mobile home page</figcaption>
+          <div class="wireframe mobile" role="img" aria-labelledby="mobile-caption" aria-describedby="mobile-layout">
+            <div aria-hidden="true">
+              <div class="wire-row"><span>Logo</span><span>Menu icon</span></div>
+              <div class="wire-block wire-image">Hero photo</div>
+              <div class="wire-block">Headline + intro <span class="wire-button">View menu</span></div>
+              <div class="wire-block">Featured drinks</div>
+              <div class="wire-block">Drink card</div>
+              <div class="wire-block">Drink card</div>
+              <div class="wire-block">Drink card</div>
+              <div class="wire-block wire-image">Coffee farm photo</div>
+              <div class="wire-block">Our coffee origins</div>
+              <div class="wire-block">Visit details / footer</div>
+            </div>
+          </div>
+          <p class="visually-hidden" id="mobile-layout">The logo and menu icon share the top row. The hero photo, headline, menu link, three drink cards, farm photo, origin story, and footer stack in one column.</p>
+        </figure>
+
+        <figure>
+          <figcaption id="desktop-caption">Desktop home page</figcaption>
+          <div class="wireframe desktop" role="img" aria-labelledby="desktop-caption" aria-describedby="desktop-layout">
+            <div aria-hidden="true">
+              <div class="wire-row"><span>Logo</span><span>Home · Menu · Visit &amp; Contact</span></div>
+              <div class="wire-columns">
+                <div class="wire-block">Headline + intro <span class="wire-button">View menu</span></div>
+                <div class="wire-block wire-image">Hero photo</div>
+              </div>
+              <div class="wire-block">Featured drinks</div>
+              <div class="wire-columns">
+                <div class="wire-block">Drink card</div>
+                <div class="wire-block">Drink card</div>
+                <div class="wire-block">Drink card</div>
+              </div>
+              <div class="wire-columns">
+                <div class="wire-block wire-image">Coffee farm photo</div>
+                <div class="wire-block">Our coffee origins</div>
+              </div>
+              <div class="wire-block">Visit details / footer</div>
+            </div>
+          </div>
+          <p class="visually-hidden" id="desktop-layout">The logo and three navigation links share the top row. The hero introduction and menu link sit beside the photo. Three featured drink cards form a row. The farm photo sits beside the origin story above the full-width footer.</p>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="masthead">
+    <p class="page-width">Donfred Vallon · WDD 131</p>
+  </footer>
+</body>
+</html>
