@@ -3,21 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Website plan for Origem Coffee, a specialty coffee project featuring Brazilian beans, a filterable menu, and a contact form.">
+  <meta name="description" content="Website plan for Baía Café, an educational project about Brazilian coffee origins, brewing methods, and saved preferences.">
   <meta name="author" content="Donfred Vallon">
-  <title>Origem Coffee | Website Plan</title>
+  <title>Baía Café | Website Plan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/siteplan.css">
 </head>
 <body>
+
   <header class="masthead">
     <div class="page-width brand">
       <span class="brand-mark" aria-hidden="true"></span>
       <div>
-        <p class="document-label">Website Planning Document</p>
-        <h1>Origem Coffee</h1>
+        <h1>Baía Café</h1>
+        <p class="document-label">Responsive Website Plan</p>
       </div>
     </div>
   </header>
@@ -25,94 +26,117 @@
   <main class="page-width">
     <section>
       <h2>Site Name</h2>
-      <p><strong>Origem Coffee</strong> takes its name from the Portuguese word for “origin,” reflecting the café’s focus on where its Brazilian coffee beans are grown. The coffee bean mark in this document will also appear in the website header.</p>
+      <p><strong>Baía Café</strong> is the name of a fictional project about Brazilian coffee. The Portuguese word <em lang="pt-BR">baía</em> means “bay” and evokes Brazil’s coastal landscape. The website uses the Baía Café wordmark in its header and footer.</p>
     </section>
 
     <section>
       <h2>Site Purpose</h2>
-      <p>The website will help coffee drinkers discover a specialty café and choose a drink or beans based on their taste. It will have three pages with shared navigation.</p>
+      <p>Baía Café will be an educational website in English for readers who want to learn where Brazilian coffee is grown and how to brew it at home. It will have three pages with shared navigation.</p>
       <ul>
-        <li><strong>Home</strong> introduces the café, highlights featured drinks, and explains where the beans come from.</li>
-        <li><strong>Menu</strong> lists drinks and beans with prices and tasting notes. Visitors can filter by category and save a favorite on their device.</li>
-        <li><strong>Visit &amp; Contact</strong> lists the café’s location and hours and provides a form for questions about drinks, beans, and visits.</li>
+        <li><strong>Home</strong> introduces the project through three topics: origin, roasting, and brewing.</li>
+        <li><strong>Origins</strong> introduces Minas Gerais, Espírito Santo, and Bahia. Readers can filter coffee profiles by region.</li>
+        <li><strong>Brewing</strong> presents V60, French press, and espresso. Readers can select a method to see its equipment and steps.</li>
       </ul>
+      <p>The site will use HTML, CSS, and JavaScript. A preferences form will let readers save their preferred region and brewing method in the browser using <code>localStorage</code>.</p>
     </section>
 
     <section>
       <h2>Scenarios</h2>
       <ul>
-        <li>What can I order if I like a smooth coffee with chocolate notes?</li>
-        <li>Which Brazilian beans can I buy to brew at home, and how much do they cost?</li>
-        <li>When is the café open, and how can I ask about milk alternatives?</li>
+        <li>How can I explore coffees from a particular region of Brazil?</li>
+        <li>What equipment and steps do I need to brew coffee with a paper filter?</li>
+        <li>How can I save my preferred region and brewing method for my next visit?</li>
       </ul>
     </section>
 
     <section>
       <h2>Color Schema</h2>
       <ul class="palette">
-        <li class="espresso"><span class="swatch" aria-hidden="true"></span><div><strong>Espresso <span>#302018</span></strong><p>Header and footer backgrounds, headings</p></div></li>
-        <li class="cream"><span class="swatch" aria-hidden="true"></span><div><strong>Cream <span>#FAF3E8</span></strong><p>Page background and text on dark surfaces</p></div></li>
-        <li class="copper"><span class="swatch" aria-hidden="true"></span><div><strong>Copper <span>#8C3E1F</span></strong><p>Links, buttons, and section rules</p></div></li>
-        <li class="roast"><span class="swatch" aria-hidden="true"></span><div><strong>Dark Roast <span>#352E29</span></strong><p>Paragraph and list text</p></div></li>
+        <li class="coffee"><span class="swatch" aria-hidden="true"></span><div><strong>Coffee Brown <span>#3D2B1F</span></strong><p>Headings, body text, and outlines</p></div></li>
+        <li class="cream"><span class="swatch" aria-hidden="true"></span><div><strong>Cream <span>#EFEAE2</span></strong><p>Page and content backgrounds</p></div></li>
+        <li class="orange"><span class="swatch" aria-hidden="true"></span><div><strong>Orange <span>#D98E5C</span></strong><p>Accent lines and button backgrounds with brown text</p></div></li>
+        <li class="petrol"><span class="swatch" aria-hidden="true"></span><div><strong>Petrol Blue <span>#2C4A52</span></strong><p>Accent for the subtitle and focus indicators</p></div></li>
       </ul>
     </section>
 
     <section>
-      <h2>Typography</h2>
+      <h2>Typography and Responsive Layout</h2>
       <ul class="type-samples">
-        <li><strong class="heading-sample">Playfair Display</strong><p>Used for the site title and section headings.</p></li>
-        <li><strong>DM Sans</strong><p>Used for body text, navigation, buttons, and form labels.</p></li>
+        <li><strong class="heading-sample">Fraunces SemiBold</strong><p>Site title, section headings, and editorial headlines.</p></li>
+        <li><strong>Inter</strong><p>Body text, navigation, buttons, and form labels.</p></li>
       </ul>
+      <p>The reading order will stay consistent at the 390 px and 1440 px reference widths. Navigation will use clear labels and support keyboard use with visible focus indicators.</p>
     </section>
 
     <section>
-      <h2>Wireframes</h2>
-      <p>The home page stacks its sections on mobile. On desktop, the hero and origin sections pair text with images, and featured drinks appear in three columns.</p>
+      <h2>Home Page Wireframes</h2>
+      <p class="wireframe-reference"><a href="https://www.figma.com/design/R1ika5KRrQF4aojDuSqvDT/Ba%C3%ADa-Caf%C3%A9-%E2%80%94-WDD131-Responsive-Website-UI?node-id=0-1">View the Baía Café wireframes in Figma</a></p>
+      <p>The desktop wireframe follows the supplied design. The mobile adaptation keeps the two photographic sections, collapses the navigation into a menu, and stacks the three topic cards.</p>
       <div class="wireframes">
         <figure>
-          <figcaption id="mobile-caption">Mobile home page</figcaption>
+          <figcaption id="mobile-caption">Mobile adaptation · 390 px</figcaption>
           <div class="wireframe mobile" role="img" aria-labelledby="mobile-caption" aria-describedby="mobile-layout">
             <div aria-hidden="true">
-              <div class="wire-row"><span>Logo</span><span>Menu icon</span></div>
-              <div class="wire-block wire-image">Hero photo</div>
-              <div class="wire-block">Headline + intro <span class="wire-button">View menu</span></div>
-              <div class="wire-block">Featured drinks</div>
-              <div class="wire-block">Drink card</div>
-              <div class="wire-block">Drink card</div>
-              <div class="wire-block">Drink card</div>
-              <div class="wire-block wire-image">Coffee farm photo</div>
-              <div class="wire-block">Our coffee origins</div>
-              <div class="wire-block">Visit details / footer</div>
+              <div class="wire-row"><strong>Baía Café</strong><span>Menu</span></div>
+              <div class="wire-band wire-hero">
+                <div><strong>Headline and introduction</strong><span class="wire-button">Learn more</span></div>
+                <span class="wire-photo">Coffee and carafe background</span>
+              </div>
+              <div class="wire-editorial">
+                <strong>Specialty coffee and its process</strong>
+                <div class="wire-cards">
+                  <div class="wire-block">Origin</div>
+                  <div class="wire-block">Roasting</div>
+                  <div class="wire-block">Brewing</div>
+                </div>
+              </div>
+              <div class="wire-band wire-callout">
+                <div><strong>Closing invitation</strong><span class="wire-button">Keep exploring</span></div>
+                <span class="wire-photo">Cup and beans background</span>
+              </div>
+              <div class="wire-row wire-footer"><strong>Baía Café</strong><span>Project note</span></div>
             </div>
           </div>
-          <p class="visually-hidden" id="mobile-layout">The logo and menu icon share the top row. The hero photo, headline, menu link, three drink cards, farm photo, origin story, and footer stack in one column.</p>
+          <p class="visually-hidden" id="mobile-layout">The header contains the wordmark and a menu button. An introduction and Learn more link overlay a coffee photo. The Origin, Roasting, and Brewing cards stack in one column. A second coffee photo backs the closing invitation and Keep exploring link, followed by the footer.</p>
         </figure>
 
         <figure>
-          <figcaption id="desktop-caption">Desktop home page</figcaption>
+          <figcaption id="desktop-caption">Desktop · 1440 px</figcaption>
           <div class="wireframe desktop" role="img" aria-labelledby="desktop-caption" aria-describedby="desktop-layout">
             <div aria-hidden="true">
-              <div class="wire-row"><span>Logo</span><span>Home · Menu · Visit &amp; Contact</span></div>
-              <div class="wire-columns">
-                <div class="wire-block">Headline + intro <span class="wire-button">View menu</span></div>
-                <div class="wire-block wire-image">Hero photo</div>
+              <div class="wire-row"><strong>Baía Café</strong><span>Home · Origins · Brewing</span><span class="wire-nav-action">Explore the process</span></div>
+              <div class="wire-band wire-hero">
+                <div><strong>Headline and introduction</strong><span class="wire-button">Learn more</span></div>
+                <span class="wire-photo">Coffee and carafe background</span>
               </div>
-              <div class="wire-block">Featured drinks</div>
-              <div class="wire-columns">
-                <div class="wire-block">Drink card</div>
-                <div class="wire-block">Drink card</div>
-                <div class="wire-block">Drink card</div>
+              <div class="wire-editorial">
+                <strong>Specialty coffee and its process</strong>
+                <div class="wire-cards">
+                  <div class="wire-block">Origin</div>
+                  <div class="wire-block">Roasting</div>
+                  <div class="wire-block">Brewing</div>
+                </div>
               </div>
-              <div class="wire-columns">
-                <div class="wire-block wire-image">Coffee farm photo</div>
-                <div class="wire-block">Our coffee origins</div>
+              <div class="wire-band wire-callout">
+                <div><strong>Closing invitation</strong><span class="wire-button">Keep exploring</span></div>
+                <span class="wire-photo">Cup and beans background</span>
               </div>
-              <div class="wire-block">Visit details / footer</div>
+              <div class="wire-row wire-footer"><strong>Baía Café · Project note</strong><span>Origin. Process. Presence.</span></div>
             </div>
           </div>
-          <p class="visually-hidden" id="desktop-layout">The logo and three navigation links share the top row. The hero introduction and menu link sit beside the photo. Three featured drink cards form a row. The farm photo sits beside the origin story above the full-width footer.</p>
+          <p class="visually-hidden" id="desktop-layout">The header contains the wordmark, three navigation links, and an Explore the process link. The introduction and Learn more link sit on the left over a full-width coffee photo. The Origin, Roasting, and Brewing cards form a row. A second full-width coffee photo backs the closing invitation and Keep exploring link. The footer contains the wordmark, a project note, and the tagline.</p>
         </figure>
       </div>
+    </section>
+
+    <section>
+      <h2>Creative Direction</h2>
+      <p>The layout will use generous spacing and a clear editorial hierarchy. Photography will use neutral, cool light, soft shadows, and a 100 mm macro lens to highlight coffee beans, textures, and lab instruments. The wireframe image areas reserve space for original Baía Café photography.</p>
+    </section>
+
+    <section>
+      <h2>Content Guidelines</h2>
+      <p>Baía Café is a fictional educational project. Content will cover coffee-growing regions, bean characteristics, and brewing techniques. Avoid invented prices, reviews, stock information, awards, certifications, and commercial claims.</p>
     </section>
   </main>
 
