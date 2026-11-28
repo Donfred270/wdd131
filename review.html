@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review Confirmation | WDD 131 | Donfred Vallon</title>
+  <meta name="description" content="See the confirmation and completed review count for the WDD 131 product review form.">
+  <meta name="author" content="Donfred Vallon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&amp;family=Literata:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="scripts/getdates.js" defer></script>
+  <script src="scripts/form.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Review Confirmation</h1>
+  </header>
+
+  <main>
+    <section class="card confirmation" aria-labelledby="confirmation-title">
+      <h2 id="confirmation-title">Product reviews</h2>
+      <p id="review-status">Use the product review form to submit a review.</p>
+      <p id="review-total" hidden>Reviews completed on this browser: <strong id="review-count"></strong></p>
+      <a class="button" href="form.html">Go to Product Review</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> | Donfred Vallon | Brazil</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>

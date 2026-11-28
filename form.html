@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Review | WDD 131 | Donfred Vallon</title>
+  <meta name="description" content="Rate a product and share feedback on its features in this WDD 131 product review form.">
+  <meta name="author" content="Donfred Vallon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&amp;family=Literata:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="scripts/getdates.js" defer></script>
+  <script src="scripts/form.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Product Review</h1>
+  </header>
+
+  <main>
+    <form class="card" method="get" action="review.html">
+      <div class="field">
+        <label for="product">Product Name</label>
+        <select id="product" name="product" required>
+          <option value="" disabled selected>Select a Product ...</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Overall Rating</legend>
+        <div class="ratings">
+          <label for="rating-1">
+            <span aria-hidden="true">1 <span class="star">★</span></span>
+            <input id="rating-1" name="rating" type="radio" value="1" aria-label="1 star" required>
+          </label>
+          <label for="rating-2">
+            <span aria-hidden="true">2 <span class="star">★</span></span>
+            <input id="rating-2" name="rating" type="radio" value="2" aria-label="2 stars" required>
+          </label>
+          <label for="rating-3">
+            <span aria-hidden="true">3 <span class="star">★</span></span>
+            <input id="rating-3" name="rating" type="radio" value="3" aria-label="3 stars" required>
+          </label>
+          <label for="rating-4">
+            <span aria-hidden="true">4 <span class="star">★</span></span>
+            <input id="rating-4" name="rating" type="radio" value="4" aria-label="4 stars" required>
+          </label>
+          <label for="rating-5">
+            <span aria-hidden="true">5 <span class="star">★</span></span>
+            <input id="rating-5" name="rating" type="radio" value="5" aria-label="5 stars" required>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="installation">Date of Installation</label>
+        <input id="installation" name="installation" type="date" required>
+      </div>
+
+      <fieldset aria-describedby="features-hint">
+        <legend>Which features did you find useful?</legend>
+        <p class="hint" id="features-hint">Check all that apply.</p>
+        <div class="features">
+          <label for="durability"><input id="durability" name="features" type="checkbox" value="durability"> Durability</label>
+          <label for="ease-of-use"><input id="ease-of-use" name="features" type="checkbox" value="ease-of-use"> Ease of Use</label>
+          <label for="performance"><input id="performance" name="features" type="checkbox" value="performance"> Performance</label>
+          <label for="design"><input id="design" name="features" type="checkbox" value="design"> Design</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="review">Written Review <span class="hint">(Optional)</span></label>
+        <textarea id="review" name="review" rows="4"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="reviewer">Your Name <span class="hint">(Optional)</span></label>
+        <input id="reviewer" name="reviewer" type="text" autocomplete="name">
+      </div>
+
+      <input class="button" type="submit" value="Post Review">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> | Donfred Vallon | Brazil</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
