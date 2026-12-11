@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Brew Brazilian coffee at home with practical starting recipes for V60, French press and espresso.">
+  <meta name="theme-color" content="#efeae2">
+  <title>Brewing | Baía Café</title>
+  <link rel="stylesheet" href="styles/baia.css">
+  <script src="scripts/baia.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="Baía Café home">
+        <img src="images/baia-cafe-logo.png" width="520" height="199" alt="">
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="origins.html">Origins</a>
+        <a href="brewing.html" aria-current="page">Brewing</a>
+        <a class="button nav-action" href="#methods">Explore the process</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-brewing" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <img src="images/coffee-branch.webp" srcset="images/coffee-branch-small.webp 640w, images/coffee-branch.webp 960w" sizes="(min-width: 48rem) 71vw, 100vw" width="960" height="1200" alt="Coffee cherries on a leafy branch above a bowl of roasted beans" fetchpriority="high">
+      </picture>
+      <div class="shell hero-copy">
+        <p class="eyebrow">A guide to brewing</p>
+        <h1 id="hero-title">Get more from every brew.</h1>
+        <p>Explore three ways to make coffee at home, with a starting recipe and equipment list for each.</p>
+        <a class="button button-light" href="#methods">Explore methods</a>
+      </div>
+    </section>
+
+    <section class="shell section" id="methods" aria-labelledby="methods-title">
+      <p class="eyebrow">Brewing methods</p>
+      <h2 id="methods-title">Choose how you want to brew.</h2>
+      <div class="card-grid method-grid">
+        <article class="editorial-card">
+          <h3>V60</h3>
+          <p>A paper filter and a controlled pour make a clear cup.</p>
+          <button type="button" data-method-choice="v60" aria-controls="recipe-v60" aria-pressed="false" hidden>Show V60 recipe</button>
+        </article>
+        <article class="editorial-card">
+          <h3>French press</h3>
+          <p>Coarse grounds steep in hot water for a full-bodied cup.</p>
+          <button type="button" data-method-choice="french-press" aria-controls="recipe-french-press" aria-pressed="false" hidden>Show French press recipe</button>
+        </article>
+        <article class="editorial-card">
+          <h3>Espresso</h3>
+          <p>Pressure and fine grounds produce a short, concentrated drink.</p>
+          <button type="button" data-method-choice="espresso" aria-controls="recipe-espresso" aria-pressed="false" hidden>Show espresso recipe</button>
+        </article>
+      </div>
+
+      <p class="interaction-status" data-method-status role="status"></p>
+      <article class="recipe" id="recipe-v60" data-method="v60">
+        <h3 tabindex="-1">V60 recipe</h3>
+        <p class="recipe-ratio">15 g coffee · 250 g water · 92–94 °C</p>
+        <p><strong>Equipment</strong> V60 dripper, paper filter, kettle, scale, grinder and a mug or carafe.</p>
+        <ol>
+          <li>Rinse the paper filter with hot water and empty the mug or carafe.</li>
+          <li>Add medium-ground coffee. Wet all the grounds with about 40 g of water and wait 30 seconds.</li>
+          <li>Pour the rest of the water in slow circles, in stages, until the scale reads 250 g. Let the water drain before serving.</li>
+        </ol>
+        <p>If the water runs through very quickly and the cup tastes thin, try a slightly finer grind.</p>
+      </article>
+      <article class="recipe" id="recipe-french-press" data-method="french-press">
+        <h3 tabindex="-1">French press recipe</h3>
+        <p class="recipe-ratio">20 g coffee · 300 g water · about 4 minutes</p>
+        <p><strong>Equipment</strong> French press, kettle, grinder, scale and a timer.</p>
+        <ol>
+          <li>Add coarse grounds to the press and pour in hot water. Stir gently to wet all the grounds.</li>
+          <li>Set the lid in place with the plunger up and let the coffee steep for about four minutes.</li>
+          <li>Press slowly, then pour all the coffee into cups or a serving vessel so it stops sitting on the grounds.</li>
+        </ol>
+        <p>If the plunger resists, pull it back slightly before pressing again.</p>
+      </article>
+      <article class="recipe" id="recipe-espresso" data-method="espresso">
+        <h3 tabindex="-1">Espresso recipe</h3>
+        <p class="recipe-ratio">18 g coffee · 36 g espresso · start near 25–30 seconds</p>
+        <p><strong>Equipment</strong> Espresso machine with a basket suited to the dose, espresso grinder, tamper and scale.</p>
+        <ol>
+          <li>Warm the machine and portafilter. Grind 18 g of coffee finely into the dry basket.</li>
+          <li>Distribute the grounds evenly and tamp level. Lock in the portafilter and place a cup on the scale.</li>
+          <li>Start the shot and stop near 36 g in the cup. Taste before changing the recipe.</li>
+        </ol>
+        <p>If the shot comes out very quickly, try grinding finer. Grind coarser if it barely flows.</p>
+      </article>
+    </section>
+
+    <section class="preferences-band" aria-labelledby="preferences-title">
+      <div class="shell section preferences-layout">
+        <div>
+          <h2 id="preferences-title">Save your coffee preferences.</h2>
+          <p>Choose a region and brewing method to open by default on this browser.</p>
+        </div>
+        <form class="preferences-form" data-preferences hidden>
+          <div>
+            <label for="preferred-region">Preferred region</label>
+            <select id="preferred-region" name="region" required>
+              <option value="all">All regions</option>
+              <option value="minas">Minas Gerais</option>
+              <option value="espirito">Espírito Santo</option>
+              <option value="bahia">Bahia</option>
+            </select>
+          </div>
+          <div>
+            <label for="preferred-method">Preferred brewing method</label>
+            <select id="preferred-method" name="method" required>
+              <option value="v60">V60</option>
+              <option value="french-press">French press</option>
+              <option value="espresso">Espresso</option>
+            </select>
+          </div>
+          <button class="button" type="submit">Save preferences</button>
+          <p class="interaction-status" data-preferences-status role="status"></p>
+        </form>
+        <noscript><p>Turn on JavaScript to save your preferences in this browser.</p></noscript>
+      </div>
+    </section>
+
+    <section class="callout" aria-labelledby="brewing-callout-title">
+      <div class="shell callout-inner">
+        <div>
+          <h2 id="brewing-callout-title">Keep the recipe. Change the coffee.</h2>
+          <p>Try the same brewing method with beans from a different region and compare the cups.</p>
+        </div>
+        <a class="button button-light" href="origins.html">Explore growing regions</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="index.html" aria-label="Baía Café home">
+        <img src="images/baia-cafe-logo.png" width="520" height="199" alt="" loading="lazy">
+      </a>
+      <p>Origin. Process. Presence.</p>
+      <small>An educational project by Donfred Vallon</small>
+      <a href="references.html">References</a>
+    </div>
+  </footer>
+</body>
+</html>

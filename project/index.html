@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Brazilian specialty coffee, from growing regions and roasting to the cup you brew at home.">
+  <meta name="theme-color" content="#efeae2">
+  <title>Baía Café | Brazilian Coffee from Origin to Cup</title>
+  <link rel="stylesheet" href="styles/baia.css">
+  <script src="scripts/baia.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="Baía Café home">
+        <img src="images/baia-cafe-logo.png" width="520" height="199" alt="">
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="origins.html">Origins</a>
+        <a href="brewing.html">Brewing</a>
+        <a class="button nav-action" href="brewing.html#methods">Explore the process</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main"> 
+    <section class="hero hero-home" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <img src="images/coffee-carafe.webp" srcset="images/coffee-carafe-small.webp 640w, images/coffee-carafe-medium.webp 960w, images/coffee-carafe.webp 1440w" sizes="(min-width: 48rem) 87vw, 100vw" width="1440" height="810" alt="A ceramic coffee cup beside a glass carafe and scattered roasted beans" fetchpriority="high">
+      </picture>
+      <div class="shell hero-copy">
+        <p class="eyebrow">Brazilian specialty coffee</p>
+        <h1 id="hero-title">Coffee has an origin. Flavor has a story.</h1>
+        <p>Follow the Brazilian coffee bean from the places where it grows to the way you brew it at home.</p>
+        <a class="button button-light" href="#from-bean">Learn more</a>
+      </div>
+    </section>
+
+    <section class="shell section" id="from-bean" aria-labelledby="from-bean-title">
+      <p class="eyebrow">From bean to cup</p>
+      <h2 id="from-bean-title">What makes a cup of coffee distinctive?</h2>
+      <div class="card-grid">
+        <article class="editorial-card">
+          <h3><a href="origins.html">Origin</a></h3>
+          <p>Growing conditions, coffee variety and how the fruit is processed all shape the bean before it is roasted. Compare three growing regions in Brazil.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>Roasting</h3>
+          <p>Roasting develops the aromas of green coffee. A lighter roast can preserve more of the bean’s acidity, while a darker roast often brings out toastier flavors.</p>
+        </article>
+        <article class="editorial-card">
+          <h3><a href="brewing.html">Brewing</a></h3>
+          <p>Grind size, water and brew time affect extraction. Try changing one variable at a time so you can taste what each adjustment does.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout callout-photo" aria-labelledby="home-callout-title">
+      <img src="images/espresso-still-life.webp" srcset="images/espresso-still-life-small.webp 640w, images/espresso-still-life.webp 1440w" sizes="100vw" width="1440" height="480" alt="" loading="lazy" decoding="async">
+      <div class="shell callout-inner">
+        <div>
+          <h2 id="home-callout-title">Take a closer look at your next cup.</h2>
+          <p>Start by finding the growing region on a bag of coffee you already enjoy.</p>
+          <a class="button button-light" href="origins.html">Explore Brazilian coffee regions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="index.html" aria-label="Baía Café home">
+        <img src="images/baia-cafe-logo.png" width="520" height="199" alt="" loading="lazy">
+      </a>
+      <p>Origin. Process. Presence.</p>
+      <small>An educational project by Donfred Vallon</small>
+      <a href="references.html">References</a>
+    </div>
+  </footer>
+</body>
+</html>
