@@ -27,7 +27,6 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-[hidden] { display: none !important; }
 
 body {
   margin: 0;
@@ -107,7 +106,10 @@ p + p { margin-top: .75rem; }
     position: absolute;
     inset: 0;
     background: var(--coffee);
-    mask: url("../images/baia-cafe-logo.png") center / contain no-repeat;
+    mask-image: url("../images/baia-cafe-logo.png");
+    mask-position: center;
+    mask-size: contain;
+    mask-repeat: no-repeat;
     content: "";
   }
 }
@@ -378,3 +380,5 @@ p + p { margin-top: .75rem; }
   .footer-inner { grid-template-columns: 1fr auto; }
   .footer-inner :is(p, a:last-child) { justify-self: end; }
 }
+
+[hidden], #site-nav[hidden] { display: none; }
